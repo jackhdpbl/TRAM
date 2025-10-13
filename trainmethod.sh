@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 echo "当前 PATH: $PATH"
 echo "开始测试......"
-#python styleadv_train_few_shot_.py --path ablation/pairnum --sample_num_per_class 5 --weight_attack 0.2 --alpha 6 --beta 11  --episode 6000
 #wait
 #python Qmatrixmethod.py --path ablation/attackparam --sample_num_per_class 5 --sample_pair_num 3 --alpha 0 --beta 0 --ratio 4 --episode 6000
 #wait
